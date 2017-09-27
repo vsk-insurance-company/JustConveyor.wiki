@@ -1,0 +1,1 @@
+Here will be describe disposed by framework metrics service, that can be used for collect internal conveyor metrics.
