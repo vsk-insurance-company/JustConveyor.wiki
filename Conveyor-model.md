@@ -1,0 +1,1 @@
+Here will be in details described Coneyor-Pipeline-Blueprint model used in framework.
